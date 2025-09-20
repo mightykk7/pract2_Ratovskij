@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76036495-F44D-4EAF-B436-AB393ED49162}|zad3\\zad3.vcxproj|C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad3\\zad3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{76036495-F44D-4EAF-B436-AB393ED49162}|zad3\\zad3.vcxproj|solutionrelative:zad3\\zad3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20FA9334-656A-4A7E-B271-F2A73B79B7C0}|zad2\\zad2.vcxproj|C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad2\\zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{20FA9334-656A-4A7E-B271-F2A73B79B7C0}|zad2\\zad2.vcxproj|solutionrelative:zad2\\zad2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5D04A55-6BE3-4BF2-BDBC-EC3516FB4283}|pract2_Ratovskij\\pract2_Ratovskij.vcxproj|C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\pract2_Ratovskij\\zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F5D04A55-6BE3-4BF2-BDBC-EC3516FB4283}|pract2_Ratovskij\\pract2_Ratovskij.vcxproj|solutionrelative:pract2_Ratovskij\\zad1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F1BBC6F-AD97-4718-82ED-4C55EC7D8DDB}|zad4\\zad4.vcxproj|C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad4\\zad4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7F1BBC6F-AD97-4718-82ED-4C55EC7D8DDB}|zad4\\zad4.vcxproj|solutionrelative:zad4\\zad4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "zad4.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad4\\zad4.cpp",
+              "RelativeDocumentMoniker": "zad4\\zad4.cpp",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad4\\zad4.cpp",
+              "RelativeToolTip": "zad4\\zad4.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-20T05:50:05.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "zad3.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad3\\zad3.cpp",
+              "RelativeDocumentMoniker": "zad3\\zad3.cpp",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad3\\zad3.cpp",
+              "RelativeToolTip": "zad3\\zad3.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-20T05:49:47.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zad2.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad2\\zad2.cpp",
+              "RelativeDocumentMoniker": "zad2\\zad2.cpp",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\zad2\\zad2.cpp",
+              "RelativeToolTip": "zad2\\zad2.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-20T05:49:34.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "zad1.cpp",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\pract2_Ratovskij\\zad1.cpp",
+              "RelativeDocumentMoniker": "pract2_Ratovskij\\zad1.cpp",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract_RatovskijM\\pract2_Ratovskij\\pract2_Ratovskij\\zad1.cpp",
+              "RelativeToolTip": "pract2_Ratovskij\\zad1.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-20T04:24:29.04Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
